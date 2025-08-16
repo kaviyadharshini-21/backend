@@ -1,0 +1,320 @@
+2025-08-15 08:35:41,690 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 08:35:41,791 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 08:36:25,966 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 08:36:25,971 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 08:36:34,605 - __main__ - INFO - Processing 10 emails with AI...
+2025-08-15 08:36:34,608 - services.enhanced_email_processor - INFO - Starting batch processing of 10 emails
+2025-08-15 08:36:34,609 - services.enhanced_email_processor - INFO - Starting classification for email 6719
+2025-08-15 08:36:34,615 - services.enhanced_email_processor - INFO - Starting classification for email 6718
+2025-08-15 08:36:34,618 - services.enhanced_email_processor - INFO - Starting classification for email 6717
+2025-08-15 08:36:34,622 - services.enhanced_email_processor - INFO - Starting classification for email 6716
+2025-08-15 08:36:34,625 - services.enhanced_email_processor - INFO - Starting classification for email 6715
+2025-08-15 08:36:34,628 - services.enhanced_email_processor - INFO - Starting classification for email 6714
+2025-08-15 08:36:34,633 - services.enhanced_email_processor - INFO - Starting classification for email 6713
+2025-08-15 08:36:34,638 - services.enhanced_email_processor - INFO - Starting classification for email 6712
+2025-08-15 08:36:34,641 - services.enhanced_email_processor - INFO - Starting classification for email 6711
+2025-08-15 08:36:34,647 - services.enhanced_email_processor - INFO - Starting classification for email 6710
+2025-08-15 08:36:37,498 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:37,510 - services.email_classification_service - INFO - Email classified: {"email_id": "6718", "sender": "DEV Community <yo@dev.to>", "subject": "Join our newest challenge with n8n and Bright Data!", "classification": {"category": "spam", "urgency": "low", "confidence": 0.9, "reasoning": "Failed to parse AI response [Spam indicators: suspicious call-to-action]"}, "timestamp": "2025-08-15T08:36:37.509937"}
+2025-08-15 08:36:37,512 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6718
+2025-08-15 08:36:37,831 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:37,832 - services.email_classification_service - INFO - Email classified: {"email_id": "6717", "sender": "LeetCode <no-reply@leetcode.com>", "subject": "LeetCode Weekly Digest", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:37.832592"}
+2025-08-15 08:36:37,833 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6717
+2025-08-15 08:36:38,082 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,087 - services.email_classification_service - INFO - Email classified: {"email_id": "6713", "sender": "Analytics Vidhya <kunalj@community.analyticsvidhya.com>", "subject": "This week on Analytics Vidhya: August 7 - August 14, 2025", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.087087"}
+2025-08-15 08:36:38,088 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6713
+2025-08-15 08:36:38,095 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,099 - services.email_classification_service - INFO - Email classified: {"email_id": "6712", "sender": "\"edX\" <news@sfmc.edx.org>", "subject": "Build new skills and unlock more career opportunities", "classification": {"category": "meeting_request", "urgency": "high", "confidence": 0.1, "reasoning": "Failed to parse AI response [Deadline keyword detected: by (\\w+day|\\d+)]"}, "timestamp": "2025-08-15T08:36:38.099586"}
+2025-08-15 08:36:38,101 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6712
+2025-08-15 08:36:38,110 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,116 - services.email_classification_service - INFO - Email classified: {"email_id": "6715", "sender": "\"DeepLearning.AI\" <no-reply@m.mail.coursera.org>", "subject": "Build GenAI app prototypes in hours instead of weeks! Join our new course", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.115856"}
+2025-08-15 08:36:38,170 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,171 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6715
+2025-08-15 08:36:38,177 - services.email_classification_service - INFO - Email classified: {"email_id": "6719", "sender": "Medium Daily Digest <noreply@medium.com>", "subject": "Exploring Omi AI: Your Wearable AI Companion | Charubala Sakthivel\r\n Raju", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.177319"}
+2025-08-15 08:36:38,182 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6719
+2025-08-15 08:36:38,260 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,263 - services.email_classification_service - INFO - Email classified: {"email_id": "6711", "sender": "LinkedIn <messages-noreply@linkedin.com>", "subject": "\ud83d\udcac Curtain, add anatek chennai", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.263056"}
+2025-08-15 08:36:38,264 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6711
+2025-08-15 08:36:38,282 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,285 - services.email_classification_service - INFO - Email classified: {"email_id": "6710", "sender": "\"Riley @ CoSchedule\" <riley@coschedule.com>", "subject": "Want More Clicks? Master Titles With Our Guide, Analyzer & Promo\r\n Bonus!", "classification": {"category": "meeting_request", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.285167"}
+2025-08-15 08:36:38,286 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6710
+2025-08-15 08:36:38,300 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,335 - services.email_classification_service - INFO - Email classified: {"email_id": "6714", "sender": "UrbanPro Team <UrbanPro-no-reply@urbanpro.com>", "subject": "Kaviya-3 new enquiries, on UrbanPro! - Students are waiting for\r\n your response! - 01:01 AM, 15 Aug ", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.335848"}
+2025-08-15 08:36:38,337 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:38,339 - services.email_classification_service - INFO - Email classified: {"email_id": "6716", "sender": "UrbanPro Team <UrbanPro-no-reply@urbanpro.com>", "subject": "10 Enquiries now have Reduced Coins - Respond now! - 15 Aug 2025", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:36:38.339865"}
+2025-08-15 08:36:38,341 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6714
+2025-08-15 08:36:38,346 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6716
+2025-08-15 08:36:40,452 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:40,524 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6718", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:40.524473"}
+2025-08-15 08:36:40,527 - services.enhanced_email_processor - INFO - Email 6718 processed successfully in 5.91s
+2025-08-15 08:36:40,825 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:40,826 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6717", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:40.825611"}
+2025-08-15 08:36:40,829 - services.enhanced_email_processor - INFO - Email 6717 processed successfully in 6.21s
+2025-08-15 08:36:42,311 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:42,439 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6712", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:42.439254"}
+2025-08-15 08:36:42,443 - services.enhanced_email_processor - INFO - Email 6712 processed successfully in 7.80s
+2025-08-15 08:36:42,913 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 17
+}
+]
+2025-08-15 08:36:42,913 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6711: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 17
+}
+]
+2025-08-15 08:36:42,916 - services.enhanced_email_processor - INFO - Email 6711 processed successfully in 8.28s
+2025-08-15 08:36:43,115 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:43,177 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6713", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:43.176489"}
+2025-08-15 08:36:43,179 - services.enhanced_email_processor - INFO - Email 6713 processed successfully in 8.55s
+2025-08-15 08:36:43,850 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:43,916 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6715", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:43.916941"}
+2025-08-15 08:36:43,920 - services.enhanced_email_processor - INFO - Email 6715 processed successfully in 9.29s
+2025-08-15 08:36:44,150 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,151 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6710: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,154 - services.enhanced_email_processor - INFO - Email 6710 processed successfully in 9.51s
+2025-08-15 08:36:44,181 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,182 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6714: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,185 - services.enhanced_email_processor - INFO - Email 6714 processed successfully in 9.56s
+2025-08-15 08:36:44,214 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,215 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6716: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-08-15 08:36:44,218 - services.enhanced_email_processor - INFO - Email 6716 processed successfully in 9.60s
+2025-08-15 08:36:45,374 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:36:45,392 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6719", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:36:45.392753"}
+2025-08-15 08:36:45,395 - services.enhanced_email_processor - INFO - Email 6719 processed successfully in 10.79s
+2025-08-15 08:36:45,475 - database.db_manager - INFO - Enhanced email 6719 saved successfully
+2025-08-15 08:36:45,504 - database.db_manager - INFO - Enhanced email 6718 saved successfully
+2025-08-15 08:36:45,525 - database.db_manager - INFO - Enhanced email 6717 saved successfully
+2025-08-15 08:36:45,549 - database.db_manager - INFO - Enhanced email 6716 saved successfully
+2025-08-15 08:36:45,572 - database.db_manager - INFO - Enhanced email 6715 saved successfully
+2025-08-15 08:36:45,595 - database.db_manager - INFO - Enhanced email 6714 saved successfully
+2025-08-15 08:36:45,618 - database.db_manager - INFO - Enhanced email 6713 saved successfully
+2025-08-15 08:36:45,641 - database.db_manager - INFO - Enhanced email 6712 saved successfully
+2025-08-15 08:36:45,661 - database.db_manager - INFO - Enhanced email 6711 saved successfully
+2025-08-15 08:36:45,683 - database.db_manager - INFO - Enhanced email 6710 saved successfully
+2025-08-15 08:40:20,408 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 08:40:20,411 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 08:40:27,201 - __main__ - INFO - Processing 10 emails with AI...
+2025-08-15 08:40:27,205 - services.enhanced_email_processor - INFO - Starting batch processing of 10 emails
+2025-08-15 08:40:27,206 - services.enhanced_email_processor - INFO - Starting classification for email 6720
+2025-08-15 08:40:27,212 - services.enhanced_email_processor - INFO - Starting classification for email 6719
+2025-08-15 08:40:27,216 - services.enhanced_email_processor - INFO - Starting classification for email 6718
+2025-08-15 08:40:27,220 - services.enhanced_email_processor - INFO - Starting classification for email 6717
+2025-08-15 08:40:27,224 - services.enhanced_email_processor - INFO - Starting classification for email 6716
+2025-08-15 08:40:27,227 - services.enhanced_email_processor - INFO - Starting classification for email 6715
+2025-08-15 08:40:27,231 - services.enhanced_email_processor - INFO - Starting classification for email 6714
+2025-08-15 08:40:27,235 - services.enhanced_email_processor - INFO - Starting classification for email 6713
+2025-08-15 08:40:27,239 - services.enhanced_email_processor - INFO - Starting classification for email 6712
+2025-08-15 08:40:27,247 - services.enhanced_email_processor - INFO - Starting classification for email 6711
+2025-08-15 08:40:29,635 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:29,640 - services.email_classification_service - INFO - Email classified: {"email_id": "6712", "sender": "\"edX\" <news@sfmc.edx.org>", "subject": "Build new skills and unlock more career opportunities", "classification": {"category": "meeting_request", "urgency": "high", "confidence": 0.1, "reasoning": "Failed to parse AI response [Deadline keyword detected: by (\\w+day|\\d+)]"}, "timestamp": "2025-08-15T08:40:29.640831"}
+2025-08-15 08:40:29,642 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6712
+2025-08-15 08:40:30,542 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,544 - services.email_classification_service - INFO - Email classified: {"email_id": "6717", "sender": "LeetCode <no-reply@leetcode.com>", "subject": "LeetCode Weekly Digest", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.544714"}
+2025-08-15 08:40:30,545 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6717
+2025-08-15 08:40:30,578 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,590 - services.email_classification_service - INFO - Email classified: {"email_id": "6718", "sender": "DEV Community <yo@dev.to>", "subject": "Join our newest challenge with n8n and Bright Data!", "classification": {"category": "spam", "urgency": "low", "confidence": 0.9, "reasoning": "Failed to parse AI response [Spam indicators: suspicious call-to-action]"}, "timestamp": "2025-08-15T08:40:30.590112"}
+2025-08-15 08:40:30,591 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6718
+2025-08-15 08:40:30,606 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,608 - services.email_classification_service - INFO - Email classified: {"email_id": "6720", "sender": "Medium <noreply@medium.com>", "subject": "Stats for your stories: Aug ", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.608577"}
+2025-08-15 08:40:30,609 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6720
+2025-08-15 08:40:30,661 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,662 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,667 - services.email_classification_service - INFO - Email classified: {"email_id": "6713", "sender": "Analytics Vidhya <kunalj@community.analyticsvidhya.com>", "subject": "This week on Analytics Vidhya: August 7 - August 14, 2025", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.667461"}
+2025-08-15 08:40:30,670 - services.email_classification_service - INFO - Email classified: {"email_id": "6715", "sender": "\"DeepLearning.AI\" <no-reply@m.mail.coursera.org>", "subject": "Build GenAI app prototypes in hours instead of weeks! Join our new course", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.670295"}
+2025-08-15 08:40:30,672 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6713
+2025-08-15 08:40:30,675 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6715
+2025-08-15 08:40:30,825 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,830 - services.email_classification_service - INFO - Email classified: {"email_id": "6714", "sender": "UrbanPro Team <UrbanPro-no-reply@urbanpro.com>", "subject": "Kaviya-3 new enquiries, on UrbanPro! - Students are waiting for\r\n your response! - 01:01 AM, 15 Aug ", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.830181"}
+2025-08-15 08:40:30,831 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6714
+2025-08-15 08:40:30,905 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:30,907 - services.email_classification_service - INFO - Email classified: {"email_id": "6716", "sender": "UrbanPro Team <UrbanPro-no-reply@urbanpro.com>", "subject": "10 Enquiries now have Reduced Coins - Respond now! - 15 Aug 2025", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:30.907844"}
+2025-08-15 08:40:30,909 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6716
+2025-08-15 08:40:31,159 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:31,162 - services.email_classification_service - INFO - Email classified: {"email_id": "6711", "sender": "LinkedIn <messages-noreply@linkedin.com>", "subject": "\ud83d\udcac Curtain, add anatek chennai", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:31.162094"}
+2025-08-15 08:40:31,163 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6711
+2025-08-15 08:40:31,333 - services.email_classification_service - ERROR - Failed to parse AI classification JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:31,338 - services.email_classification_service - INFO - Email classified: {"email_id": "6719", "sender": "Medium Daily Digest <noreply@medium.com>", "subject": "Exploring Omi AI: Your Wearable AI Companion | Charubala Sakthivel\r\n Raju", "classification": {"category": "other", "urgency": "medium", "confidence": 0.1, "reasoning": "Failed to parse AI response"}, "timestamp": "2025-08-15T08:40:31.337888"}
+2025-08-15 08:40:31,339 - services.enhanced_email_processor - INFO - Starting comprehensive analysis for email 6719
+2025-08-15 08:40:32,314 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:32,479 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6712", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:32.479248"}
+2025-08-15 08:40:32,483 - services.enhanced_email_processor - INFO - Email 6712 processed successfully in 5.24s
+2025-08-15 08:40:34,131 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:34,131 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6717", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:34.131880"}
+2025-08-15 08:40:34,134 - services.enhanced_email_processor - INFO - Email 6717 processed successfully in 6.91s
+2025-08-15 08:40:34,152 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:34,216 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6718", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:34.216628"}
+2025-08-15 08:40:34,220 - services.enhanced_email_processor - INFO - Email 6718 processed successfully in 7.00s
+2025-08-15 08:40:35,294 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:35,352 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6714", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:35.352293"}
+2025-08-15 08:40:35,357 - services.enhanced_email_processor - INFO - Email 6714 processed successfully in 8.13s
+2025-08-15 08:40:35,380 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 25
+}
+]
+2025-08-15 08:40:35,383 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6716: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 25
+}
+]
+2025-08-15 08:40:35,382 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:35,391 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6720", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:35.391004"}
+2025-08-15 08:40:35,393 - services.enhanced_email_processor - INFO - Email 6716 processed successfully in 8.17s
+2025-08-15 08:40:35,395 - services.enhanced_email_processor - INFO - Email 6720 processed successfully in 8.19s
+2025-08-15 08:40:35,475 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:35,539 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6713", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:35.539721"}
+2025-08-15 08:40:35,543 - services.enhanced_email_processor - INFO - Email 6713 processed successfully in 8.31s
+2025-08-15 08:40:35,639 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:35,719 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6715", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:35.719323"}
+2025-08-15 08:40:35,723 - services.enhanced_email_processor - INFO - Email 6715 processed successfully in 8.50s
+2025-08-15 08:40:36,637 - services.thread_analysis_service - ERROR - AI analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 23
+}
+]
+2025-08-15 08:40:36,638 - services.thread_analysis_service - ERROR - Thread analysis failed for email 6711: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 23
+}
+]
+2025-08-15 08:40:36,641 - services.enhanced_email_processor - INFO - Email 6711 processed successfully in 9.39s
+2025-08-15 08:40:40,002 - services.thread_analysis_service - ERROR - Failed to parse AI analysis JSON: Expecting value: line 1 column 1 (char 0)
+2025-08-15 08:40:40,028 - services.thread_analysis_service - INFO - Email analyzed: {"email_id": "6719", "analysis": {"summary_confidence": 0.1, "intent_confidence": 0.1, "action_items_count": 0, "key_points_count": 0, "primary_intent": "inform"}, "timestamp": "2025-08-15T08:40:40.028871"}
+2025-08-15 08:40:40,032 - services.enhanced_email_processor - INFO - Email 6719 processed successfully in 12.82s
+2025-08-15 08:40:40,171 - database.db_manager - INFO - Enhanced email 6720 saved successfully
+2025-08-15 08:40:40,194 - database.db_manager - INFO - Enhanced email 6719 saved successfully
+2025-08-15 08:40:40,215 - database.db_manager - INFO - Enhanced email 6718 saved successfully
+2025-08-15 08:40:40,238 - database.db_manager - INFO - Enhanced email 6717 saved successfully
+2025-08-15 08:40:40,259 - database.db_manager - INFO - Enhanced email 6716 saved successfully
+2025-08-15 08:40:40,281 - database.db_manager - INFO - Enhanced email 6715 saved successfully
+2025-08-15 08:40:40,304 - database.db_manager - INFO - Enhanced email 6714 saved successfully
+2025-08-15 08:40:40,329 - database.db_manager - INFO - Enhanced email 6713 saved successfully
+2025-08-15 08:40:40,351 - database.db_manager - INFO - Enhanced email 6712 saved successfully
+2025-08-15 08:40:40,376 - database.db_manager - INFO - Enhanced email 6711 saved successfully
+2025-08-15 09:29:08,441 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 09:29:08,441 - api.deps.database - INFO - Email database manager initialized
+2025-08-15 09:29:08,443 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 09:29:08,444 - api.deps.database - INFO - Learning engine initialized
+2025-08-15 09:34:16,104 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 09:34:16,105 - api.deps.database - INFO - Email database manager initialized
+2025-08-15 09:34:16,110 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 09:34:16,110 - api.deps.database - INFO - Learning engine initialized
+2025-08-15 09:57:12,394 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 09:57:12,438 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 09:57:32,989 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 09:57:32,991 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 10:00:57,539 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 10:00:57,541 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 10:01:43,350 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 10:01:43,354 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 21:34:34,543 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 21:34:34,544 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 21:55:58,276 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 21:55:58,278 - api.deps.database - ERROR - Database initialization failed: 'EmailDatabaseManager' object has no attribute 'initialize_db'
+2025-08-15 21:56:54,844 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 21:56:54,847 - api.deps.database - INFO - Database initialized successfully
+2025-08-15 21:58:10,361 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-15 21:58:10,366 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 21:58:10,367 - api.deps.database - INFO - Database initialized successfully
+2025-08-15 21:58:10,368 - app.main - INFO - Database initialized successfully
+2025-08-15 21:58:38,341 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-15 21:58:38,345 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 21:58:38,345 - api.deps.database - INFO - Database initialized successfully
+2025-08-15 21:58:38,346 - app.main - INFO - Database initialized successfully
+2025-08-15 21:58:45,781 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 21:58:58,468 - app.main - INFO - Shutting down Email & Calendar AI Backend...
+2025-08-15 22:01:18,847 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-15 22:02:58,638 - app.main - INFO - Shutting down Email & Calendar AI Backend...
+2025-08-15 22:03:33,476 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-15 22:03:33,481 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 22:03:33,482 - api.deps.database - INFO - Database initialized successfully
+2025-08-15 22:03:33,483 - app.main - INFO - Database initialized successfully
+2025-08-15 22:37:42,475 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-15 22:37:42,483 - database.db_manager - INFO - Email database initialized successfully
+2025-08-15 22:37:42,484 - api.deps.database - INFO - Database initialized successfully
+2025-08-15 22:37:42,486 - app.main - INFO - Database initialized successfully

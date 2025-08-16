@@ -1,0 +1,26 @@
+2025-08-16 06:03:00,269 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-16 06:03:00,304 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:03:00,315 - api.deps.database - INFO - Database initialized successfully
+2025-08-16 06:03:00,316 - app.main - INFO - Database initialized successfully
+2025-08-16 06:08:42,434 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:08:42,611 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-16 06:08:42,614 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:08:42,637 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-16 06:08:42,641 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:08:52,717 - mail - INFO - Processing 20 emails with AI...
+2025-08-16 06:08:52,719 - mail - ERROR - Failed to fetch emails: asyncio.run() cannot be called from a running event loop
+2025-08-16 06:09:25,446 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-16 06:10:47,854 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:12:11,202 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-16 06:12:11,222 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:12:11,248 - services.learning_service - INFO - Learning database initialized successfully
+2025-08-16 06:12:11,252 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:12:24,115 - mail - INFO - Processing 20 emails with AI...
+2025-08-16 06:12:24,116 - mail - ERROR - Failed to fetch emails: asyncio.run() cannot be called from a running event loop
+2025-08-16 06:12:24,129 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:14:29,657 - app.main - INFO - Shutting down Email & Calendar AI Backend...
+2025-08-16 06:15:06,989 - app.main - INFO - 🚀 Starting Email & Calendar AI Backend...
+2025-08-16 06:15:06,993 - database.db_manager - INFO - Email database initialized successfully
+2025-08-16 06:15:06,994 - api.deps.database - INFO - Database initialized successfully
+2025-08-16 06:15:06,997 - app.main - INFO - Database initialized successfully
+2025-08-16 06:17:16,940 - app.main - INFO - Shutting down Email & Calendar AI Backend...
